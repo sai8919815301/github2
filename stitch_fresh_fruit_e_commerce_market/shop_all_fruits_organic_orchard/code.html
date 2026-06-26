@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop | Organic Orchard</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f0f1f0",
+                        "surface-bright": "#f9f9f8",
+                        "surface-container-high": "#e7e8e7",
+                        "outline-variant": "#bfc9c1",
+                        "primary-fixed-dim": "#95d4b3",
+                        "surface-dim": "#d9dad9",
+                        "surface-tint": "#2c694e",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#6b4b00",
+                        "surface": "#f9f9f8",
+                        "secondary-fixed": "#ffdea9",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffdad6",
+                        "tertiary-container": "#be121a",
+                        "primary-fixed": "#b1f0ce",
+                        "tertiary-fixed-dim": "#ffb4ab",
+                        "on-tertiary-container": "#ffcec9",
+                        "inverse-surface": "#2e3131",
+                        "background": "#f9f9f8",
+                        "surface-container": "#edeeed",
+                        "outline": "#707973",
+                        "on-secondary-fixed-variant": "#5e4100",
+                        "on-background": "#191c1c",
+                        "on-error-container": "#93000a",
+                        "secondary": "#7d5800",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary": "#0f5238",
+                        "on-primary-fixed": "#002114",
+                        "surface-container-low": "#f3f4f3",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#271900",
+                        "surface-container-highest": "#e1e3e2",
+                        "secondary-container": "#ffb702",
+                        "tertiary": "#95000d",
+                        "inverse-primary": "#95d4b3",
+                        "primary-container": "#2d6a4f",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#ffba27",
+                        "on-tertiary-fixed": "#410002",
+                        "on-primary-container": "#a8e7c5",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "surface-variant": "#e1e3e2",
+                        "on-surface-variant": "#404943",
+                        "on-tertiary-fixed-variant": "#93000d",
+                        "on-surface": "#191c1c",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Be Vietnam Pro"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "display-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .product-card-shadow {
+            box-shadow: 0px 4px 20px rgba(15, 82, 56, 0.05);
+        }
+        .product-card-shadow:hover {
+            box-shadow: 0px 10px 30px rgba(15, 82, 56, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-dim shadow-sm w-full top-0 sticky z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim font-bold cursor-pointer transition-all active:scale-95">Organic Orchard</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-primary transition-colors cursor-pointer active:scale-95" href="#">Shop</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors cursor-pointer active:scale-95" href="#">Categories</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors cursor-pointer active:scale-95" href="#">Local</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors cursor-pointer active:scale-95" href="#">Harvest</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors cursor-pointer active:scale-95" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48" placeholder="Search fresh produce..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer transition-all active:scale-95 p-2 rounded-full hover:bg-surface-container-high">shopping_cart</button>
+<button class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer transition-all active:scale-95 p-2 rounded-full hover:bg-surface-container-high">account_circle</button>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero / Section Header -->
+<section class="px-margin-mobile md:px-margin-desktop py-12 md:py-20 max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Summer Harvest</h1>
+<p class="text-on-surface-variant max-w-2xl font-body-lg text-body-lg">Discover the peak of seasonal freshness. Our orchard-direct fruits are picked daily at sunrise and delivered straight to your door within 24 hours.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-3 rounded-full border border-outline text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined">tune</span>
+                        Filters
+                    </button>
+<div class="relative group">
+<button class="flex items-center gap-2 px-6 py-3 rounded-full border border-outline text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-all">
+                            Sort by: Featured
+                            <span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bento / Catalog Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Product Card: Apple -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10 flex gap-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Organic</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">New</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Red Apple" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9iO8EPa-kN6IMkcpuNE5PdrmBkE6M2kLGuf7qrhkhvms2LVQviU3ZYCd0_fdAUvPiMvcaIRz5ioGbzDPiTObqw1uix11B-7vcbOZDWzAtuHqMIiJG9jYxSTNouHGIaFhS6gGmm4snHy4cRV9sAgFebsXe4v-Zf0S3KfaF2bI3SPygfMe0A8BXP3OKIzYRcxQqFF3_ai3opT1Tg9M5HN0fKhEBmSqUH_BAsFFrgKulNjUB9l3-YgNypqAtZGLj00_P612CddI3HCc"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Honeycrisp Apple</h3>
+<div class="flex items-center text-primary">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+<span class="text-label-sm font-label-sm ml-1">Fresh</span>
+</div>
+</div>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Local Orchard • 1lb</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$4.99</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Banana -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Non-GMO</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Banana" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADt_TZkaa1eUaCYUfSKkJZ-PpYLnYt1k6gy6aJCdoe_iICuLIXIRdU-7VF7SP6RwmpJgeoqHPlfLxK5tPmsOtk0NTZWm22cecNRuGfG4M3r-Di0WVI7rNNQWXWiJQ46nOVcXEb5tjm1W-hG_mDYDUiN4yosaodDFvcXwk2jafAZkK3msJszHZ_dMtIqPl7QDZlTQmCvTfk-DOQylGkWh4uJVNvNWcntit3lVi_LQZRcPsOiI5S4BeyeYqVm3vM0MfaMUsvm-Sm8C4"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Cavendish Banana</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Fair Trade • Bunch</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$2.49</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Orange -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Organic</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Orange" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKFEdko4glKUTh9k8X7oHfSRytP4kSIwIRSA-UvEaBjs5P3_yhDUA_s_UoUV_VIafoy7Tp0CPJUVee3pNRh1b7HXo7e9RXB81BuIWQqeIby7Feb4YFm6-RCwdplzfGTUzocemVD13IuSVtUsTO6OgMdrC_6pZtRzvK7xpPwuBJ7q6Ij9wfmwCYkSqYbAvXHCAI8VTdbfoTyBsN80JW-v7k8HdcDizTkuaQJ9xrUnnWeVpJSaA58BQjgGh-T5IHo9fznWc9RmGaejA"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Valencia Orange</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Sun-Drenched • 3lb Bag</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$6.99</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Mango -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Mango" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDld8GmCeIa1fzasvOuVLLoNYA-s20FP3JiUtf-LXcD6fIZQxwr-5jaQV5TqF2rnKpVZfgRToGIQXAcOSdbxYyxjt33j-b2KvggA0UAdh7z435kJdeRejTUPp0WfjpJnCCFFlGOe-gZQRdBxCq3dENW3wGlXX8kgdFqdIZuVaK_8wNbKFMuB7WIWiplKcExx6_EEktSWFF3TFJrydq-5yEVYcjtinDnvSRKLFa6nfrAHN7K4p8w4RXGWkRDmNFg4c4ArG5RLbL0uf4"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Alphonso Mango</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Exotic Sweet • Each</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$3.25</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Grapes -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Organic</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Grapes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1DGXJ1qDOxaBm-pfPLVsBp5Wx6In_aPbHtIO3CGvH1X5KjqxcShRyO18BJ8z_PJk6OTjpWICPSV10fEEdaHnp13WAjK3kMl2l80yXhkA0XDrckSMT69xu9rp8oNsnNKN5vC647Hkx8SPX9V7CAbKvlnxM0pxdLViUqhyI6QFg-_dzXqs16wHqj07eyCIV3zDq924Q6tXcgf0LDSwQTqEkLqIReIahcJjLHPW-0pAAO8qiMVpEnott3RFlVXV_Jlye29LcJOh9reA"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Concord Grapes</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Vine-Ripened • 1lb</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$5.50</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Pineapple -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Pineapple" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrttoA09lAnHIJxzSwe5AFieL4qaOcklWOrItn9wyOboNC17nH134P5_3XlDIgINVP1ZiG-wBsdKmzpD9uMNsZe2X2KCpyV7DObxpBEJ_oWsSLavavKP5tippXgG1CYLpXz-R-ZPs6G-LBmh0me42CYqkWk_v4YFLfASMbgIxwcLCivVmhc3N0SEeK8tHlMnG8XNIqeycYdL2HAmyE1y9DPJW5yjXmCBETbsWBhFTs2tNZNKAd-1rPCpmlvQRq-ZsMRjFVUGNEvQw"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Golden Pineapple</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Costa Rican • Large</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$7.99</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Strawberry -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10 flex gap-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Organic</span>
+<span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-3 py-1 rounded-full">Limited</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Strawberries" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0Nd7ONZeMCB4AmsTpYnUPDKp-OKjUerNsf_9tglnFjuud65Fm3vNUbq32Ujuz1G1k2sIFjRV0oxp9TJoYopMnua6C2OnbbZnf0l2veGkeGett2DTC4LZqMdgYxdZg_Gt2EXNkEj4uc74M0hoFJ66DlSXJoeK4k5q5UOQFsm4xIIbt6wCnfuhgxNHQEjd0oy7pNEDIVvLpaN4EfPNsbTeY_ZImBbuqNsd7yW9QJ6Tnk0mLNNRm-XlM0K9YkeA5058m6hCMlp2q1rk"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Summer Strawberries</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Picked Today • 16oz</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$8.45</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Watermelon -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Watermelon" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVPrJJFaSJjxilU9rX5-9HowQy95aUyvmeiPXnp1JyS7urf30bBLN0RK-oun-fYIx1U80mmZjUjUSPw3IBw1LiEhbtHJxPfIMUrNludY0DFA__u0eDGVcgdBeakh43qy8HHGP58OX7oi6We496SqqncBg42gclH3-J3-hnklJ4onUDmUKmH6Djeiv6SqhZOg4xSD9Y-e3aloEoHho0WJ_NR90iFgzb55tSGNvL-6FOsLbquHUY_PaXquRqEsV0gluFhzAkrQUn6zY"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Seedless Watermelon</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Cool &amp; Sweet • Large</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$9.99</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Papaya -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-3 py-1 rounded-full">Organic</span>
+</div>
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Papaya" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYUdJWp9hOFo7jHeqS1yYtGrCpKV0hWtR1sA6YZPQZMvLP9x1pOrOl1XKj-BNDbgVdEDzyTwHBA43dWhQuCLjCZmCGVKGv7NwdaaXEp2qPA-RlmUERi1DMPctrKAnIFLUGZz0oMU1JXs_Br36eKNSEL_eo0qkt_Hm7XWj9cgH3nh7IWCynVSZ7RaTFzh-otWEQ7Uo_4eMAzyZreBR6IoBhFQf5YA34xxOrtn7D1NJ84eczxx_7SiaVDl5PBQ3M2iHLH1ZcJbAVcY"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Maradol Papaya</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Vibrant &amp; Juicy • Each</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$5.20</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<!-- Product Card: Kiwi -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden product-card-shadow transition-all duration-300 relative flex flex-col">
+<div class="aspect-square bg-surface-container-low overflow-hidden relative">
+<img alt="Kiwi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVW0V8zy_zqf7v0HvqH3KyK42ORIIOyFhzGFMn4ed3SBh4X47gYFtJGdtwUDn3X-2p-TXaYlhpIZDk3OEQp_1ZtWEgk4guJUCA0UHVdB_iRNf_DM85GzsElHpoqlGddsQ7wJJljUJyQUmxy_VYh1daLNYJUZeg2YfObhTe24BwWOSAXKNMf8QdNq7PQx4HhFTPK8yx3vp-MYe3WnyV_gltKnhdO1TieKhMJQELTFdiLPNoLiejUcXgHmqoC17HO-FdTlWW5Feptbk"/>
+<button class="absolute bottom-4 right-4 bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all active:scale-90">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Golden Kiwi</h3>
+<p class="text-on-surface-variant font-label-sm text-label-sm mb-4">Zesty &amp; Bright • 4 Pack</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="text-primary font-bold text-xl">$4.15</span>
+<button class="text-primary font-label-sm text-label-sm hover:underline">View Details</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination/Load More -->
+<div class="flex justify-center mt-16">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-sm text-label-sm hover:shadow-xl transition-all active:scale-95 flex items-center gap-2">
+                    Load More Varieties
+                    <span class="material-symbols-outlined">keyboard_arrow_down</span>
+</button>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="bg-primary-container rounded-3xl p-8 md:p-16 flex flex-col md:flex-row items-center justify-between overflow-hidden relative">
+<div class="relative z-10">
+<h2 class="text-on-primary-container font-headline-md text-headline-md mb-4">Join our Orchard Subscription</h2>
+<p class="text-on-primary-container opacity-90 max-w-md mb-8">Save 15% on weekly deliveries of seasonal fruit. No commitment, pause anytime.</p>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-full font-label-sm text-label-sm hover:bg-secondary-fixed transition-colors">Start Saving Now</button>
+</div>
+<div class="absolute -right-20 -bottom-20 opacity-20 transform rotate-12">
+<span class="material-symbols-outlined text-[300px] text-on-primary-container">shopping_basket</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface w-full mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto gap-8">
+<div class="flex flex-col items-center md:items-start">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim font-bold mb-4">Organic Orchard</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant max-w-xs text-center md:text-left">
+                    Cultivating the finest organic produce with respect for nature and community.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<nav class="flex flex-col items-center md:items-start gap-2">
+<span class="text-primary dark:text-primary-fixed-dim font-bold font-label-sm text-label-sm uppercase tracking-widest mb-2">Shop</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Fruit Baskets</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Bulk Orders</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Gift Cards</a>
+</nav>
+<nav class="flex flex-col items-center md:items-start gap-2">
+<span class="text-primary dark:text-primary-fixed-dim font-bold font-label-sm text-label-sm uppercase tracking-widest mb-2">Support</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Shipping Info</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary transition-opacity" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="flex flex-col items-center md:items-end">
+<div class="flex gap-4 mb-6">
+<button class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-lg">public</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+<span class="material-symbols-outlined text-lg">mail</span>
+</button>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-outline-variant">© 2024 Organic Orchard. All Rights Reserved.</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for adding to cart
+        document.querySelectorAll('button').forEach(btn => {
+            if(btn.innerHTML.includes('add')) {
+                btn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const originalContent = btn.innerHTML;
+                    btn.innerHTML = '<span class="material-symbols-outlined">check</span>';
+                    btn.classList.replace('bg-primary', 'bg-secondary-container');
+                    btn.classList.replace('text-on-primary', 'text-on-secondary-container');
+                    
+                    setTimeout(() => {
+                        btn.innerHTML = originalContent;
+                        btn.classList.replace('bg-secondary-container', 'bg-primary');
+                        btn.classList.replace('text-on-secondary-container', 'text-on-primary');
+                    }, 2000);
+                });
+            }
+        });
+    </script>
+</body></html>

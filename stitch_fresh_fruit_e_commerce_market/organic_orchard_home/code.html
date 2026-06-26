@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Organic Orchard | Fresh from the Grove</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#f0f1f0",
+                      "surface-bright": "#f9f9f8",
+                      "surface-container-high": "#e7e8e7",
+                      "outline-variant": "#bfc9c1",
+                      "primary-fixed-dim": "#95d4b3",
+                      "surface-dim": "#d9dad9",
+                      "surface-tint": "#2c694e",
+                      "error": "#ba1a1a",
+                      "on-secondary-container": "#6b4b00",
+                      "surface": "#f9f9f8",
+                      "secondary-fixed": "#ffdea9",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#ffdad6",
+                      "tertiary-container": "#be121a",
+                      "primary-fixed": "#b1f0ce",
+                      "tertiary-fixed-dim": "#ffb4ab",
+                      "on-tertiary-container": "#ffcec9",
+                      "inverse-surface": "#2e3131",
+                      "background": "#f9f9f8",
+                      "surface-container": "#edeeed",
+                      "outline": "#707973",
+                      "on-secondary-fixed-variant": "#5e4100",
+                      "on-background": "#191c1c",
+                      "on-error-container": "#93000a",
+                      "secondary": "#7d5800",
+                      "surface-container-lowest": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "primary": "#0f5238",
+                      "on-primary-fixed": "#002114",
+                      "surface-container-low": "#f3f4f3",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#271900",
+                      "surface-container-highest": "#e1e3e2",
+                      "secondary-container": "#ffb702",
+                      "tertiary": "#95000d",
+                      "inverse-primary": "#95d4b3",
+                      "primary-container": "#2d6a4f",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed-dim": "#ffba27",
+                      "on-tertiary-fixed": "#410002",
+                      "on-primary-container": "#a8e7c5",
+                      "on-primary-fixed-variant": "#0e5138",
+                      "surface-variant": "#e1e3e2",
+                      "on-surface-variant": "#404943",
+                      "on-tertiary-fixed-variant": "#93000d",
+                      "on-surface": "#191c1c",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "container-max": "1280px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Be Vietnam Pro"],
+                      "headline-md": ["Plus Jakarta Sans"],
+                      "body-lg": ["Be Vietnam Pro"],
+                      "display-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Be Vietnam Pro"],
+                      "display-lg-mobile": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface dark:bg-surface-dim shadow-sm">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim font-bold cursor-pointer transition-all active:scale-95">Organic Orchard</span>
+<div class="hidden md:flex gap-6 font-body-md text-body-md">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 cursor-pointer transition-all active:scale-95" href="#">Shop</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer transition-all active:scale-95" href="#">Categories</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer transition-all active:scale-95" href="#">Local</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer transition-all active:scale-95" href="#">Harvest</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer transition-all active:scale-95" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer transition-all active:scale-95 p-2 rounded-full hover:bg-surface-container">shopping_cart</span>
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim cursor-pointer transition-all active:scale-95 p-2 rounded-full hover:bg-surface-container">account_circle</span>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden pt-8">
+<div class="absolute right-0 top-0 w-1/2 h-full hidden lg:block opacity-20 pointer-events-none">
+<div class="w-full h-full float-animation" data-alt="A macro overhead artistic photograph of a sprawling variety of orchard-fresh fruits including bright oranges, deep red strawberries, and fuzzy peaches arranged on a rustic light wood table. Soft morning sunlight streams through a window, creating long shadows and high-key, airy lighting. The composition is organic and abundant, emphasizing a premium farmer's market aesthetic with rich green leaf accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDlfdjgEEs4HTJb0RL-td2L9HWflaQBQQXSPhyeaE4RElZi6jYg0sCYqcs2hyowqSpNwZj8GjmNOt0gAGPNN63-O6Jh6F5n-NK51r_o2LHHmhakdV__uyt6Dbc2ND1Y5rXqipHcbzP1BDqntphjYRY3egktjSDPXc7-RVdPhoZjT_oS5lhhAcWPq1DqI6xVwuzDPtU15DvOyH5vv0VaAYcqTyqZV0AljllR92Yx_8QOCR171NTarJJTevMQoF-Qm8XcsrtFhZELzQM')"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2 px-4 py-2 bg-primary-fixed text-on-primary-fixed rounded-full w-fit">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Harvested Today</span>
+</div>
+<h1 class="font-display-lg text-display-lg lg:text-[72px] leading-[1.1] text-on-background max-w-xl">
+                        Fresh from the <span class="text-primary italic">Grove</span> to your Door.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Experience the peak of seasonal flavor with our hand-picked, pesticide-free collection. Direct from local sustainable orchards, delivered within 24 hours.
+                    </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-xl font-label-sm text-label-sm hover:shadow-lg transition-all active:scale-95 flex items-center gap-2">
+                            Explore Today's Selection
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="px-8 py-4 border-2 border-primary text-primary rounded-xl font-label-sm text-label-sm hover:bg-primary-fixed transition-all active:scale-95">
+                            Our Story
+                        </button>
+</div>
+</div>
+<div class="relative group">
+<div class="aspect-square rounded-[40px] overflow-hidden shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]">
+<img class="w-full h-full object-cover" data-alt="A stunning, high-resolution portrait of a hand holding a wicker basket overflowing with vibrant organic apples, pears, and plums. The lighting is warm and golden-hour, casting a soft glow on the dew-covered fruit. The background is a blurred green orchard, maintaining a focus on the vivid colors and pristine texture of the fresh produce." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy8Jpk2XvonkNglgUW8mxqebufNIj3TkJrPpfqhdjiVXxkxixVv_0zxLkJRVoZaBZoKTo_saZorlNAUsuTavtvUZ2yMLX1k_amMLy7kcuZBASEQFoO2xACPj_Yvq2tKWjNerBGlsbiYwH23crkxhpQZNlcbmEJ-OmDuxI1QxCbZ10NAe4OGyQU1uXsgUpDi4gQPI-jt-zVWPr5_Am1v0a7_SVB2Va8u-69DMWdN8y7zRbMXd3hmnT5c2bflo_LuU8xm4xU62d6TxE"/>
+</div>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-3xl shadow-xl flex items-center gap-4 border border-white/50">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<div class="font-label-sm text-label-sm text-on-surface">4.9/5 Rating</div>
+<div class="text-[12px] text-on-surface-variant">From 2,000+ Fruit Lovers</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Weekly Specials: Bento Grid -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-background">Weekly Specials</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Limited time offers from our local growers.</p>
+</div>
+<a class="text-primary font-label-sm text-label-sm flex items-center gap-2 group" href="#">
+                    View All Specials
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">trending_flat</span>
+</a>
+</div>
+<div class="bento-grid">
+<!-- Main Feature -->
+<div class="col-span-12 md:col-span-8 h-[500px] relative rounded-3xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-all">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A crisp, close-up shot of several split-open dragon fruits and sliced kiwis on a white marble slab. The vibrant pink and deep green colors contrast beautifully against the clean background. Soft, diffused daylight highlights the tiny black seeds and juicy texture. The overall aesthetic is professional, clean, and high-end culinary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVnuiWSi7D19T4a--ViXlcv3Maq0B9jeYiWBsvPAv8kfNpmJ4vgz7Wm5zTR5ESxXSq32tPVtq8efceiICEUFmpzNDDQoAy1IYflW0vo_3AOt16K4VAcNke3Met7XCewrEWbjplgRIHuqDXt0BMikc7me4kFOJH888AkMmo2qmgPfzJiF9MZPzqwRwVXKd1domWONFhT025-yvoNOmerVNuIrGgWSQoZzSAEBbGQCAu1KVN_crV6jhTQr0CNoqSCVjnnJgKikd1mf8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded-full text-[12px] font-bold mb-4 inline-block uppercase">Limited Batch</span>
+<h3 class="font-headline-md text-[32px] mb-2">Exotic Medley Pack</h3>
+<p class="font-body-md opacity-90 max-w-md">The season's rarest picks including Dragonfruit, Passionfruit, and Kiwi.</p>
+<div class="mt-6 flex items-center gap-4">
+<span class="text-[24px] font-bold">$24.99</span>
+<button class="bg-white text-primary px-6 py-2 rounded-full font-label-sm text-label-sm transition-all active:scale-95">Quick Add</button>
+</div>
+</div>
+</div>
+<!-- Secondary Special -->
+<div class="col-span-12 md:col-span-4 h-[500px] relative rounded-3xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-all">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A bunch of golden Cavendish bananas and deep blue concord grapes resting on a minimalist linen cloth. The lighting is bright and cheerful, evoking a sun-drenched kitchen scene. The focus is sharp on the water droplets on the grapes, emphasizing freshness. Clean light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC38mo9zVRGKU2-uU_IO9Lg5d-GRis2VOJHgs9kHdAyXpO4rB82jeIGrHGOBWWD-Ozk9g9q07fos7r13zIUPdJtrUlPMczsaUebt_mOfclgUnue_7OfC2Log0__McOVi6HftbCMtoJLLBY5U2adH8NcUt--Ezmbgg48yAZ23ArK9UY4EhBH4LlSDGoOFuWJlSwPl82EIxAlO_apJ-MHNbEv5J2E5M4fBEUthJ4yGSJ4FMMhipjg4V5yI2KWgSqUNfQAdnIoxmB-iSw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<h3 class="font-headline-md text-headline-md mb-2">Morning Smoothie Kit</h3>
+<p class="font-body-md opacity-90">Bananas, Berries &amp; Citrus.</p>
+<div class="mt-4 flex items-center gap-3">
+<span class="font-bold">$12.50</span>
+<div class="w-8 h-8 bg-white/20 backdrop-blur rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Favorites: Product Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-[40px] text-on-background mb-4">Customer Favorites</h2>
+<div class="flex justify-center gap-3">
+<span class="px-4 py-1 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">Best Sellers</span>
+<span class="px-4 py-1 rounded-full bg-white text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Citrus</span>
+<span class="px-4 py-1 rounded-full bg-white text-on-surface-variant border border-outline-variant font-label-sm text-label-sm">Berries</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest rounded-3xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Close-up of three bright yellow lemons with waxy skin and green leaves still attached. Minimalist white background with soft shadows. High contrast and clean lighting to showcase the organic texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC60soKMgRtUQqhek18gllXdFwlP5-GK3ebkBM1hswQnrpUtZxauVUf_h650rYfjSc43SoRJsFgtzS_z2mTT--HC90QCETmwMOKSH3Dn1g6C0KvMVglaRSVLkDKzV65xR8ODF0puSv0IYA4uxxKni27j5LUna2A73pLiwx0lF8gek7PlM14ulTHkkGAVmkFwfgsQkB_02msgtVKoxVHVnw7ipKVhS_6bYaP1tqNmUsSCmD_CB4qPJ0zbM7Kpvg6QkwewKOjPxyIQaM"/>
+<div class="absolute top-3 left-3 bg-primary-fixed/80 backdrop-blur px-2 py-1 rounded-lg text-[10px] font-bold text-on-primary-fixed uppercase">Organic</div>
+<button class="absolute bottom-3 right-3 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shadow-lg transition-all active:scale-90 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="px-2">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline-md text-body-lg text-on-surface">Sicilian Lemons</h4>
+<span class="text-primary font-bold">$4.99/lb</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[12px] font-semibold">4.8</span>
+<span class="text-[12px] text-on-surface-variant ml-1">(120 reviews)</span>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest rounded-3xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="A handful of plump, deep blue blueberries on a light ceramic surface. The blueberries are coated in a natural white waxy bloom, indicating freshness. Soft side-lighting creates depth and highlights the round shapes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkTeF0U3NQnC03ZZ1vayd-03q92qwQi3Kv-XPNL7GDtqZmZiWlLV4-0dNmOXGLz1yjYNXUn0fO8y4BzXxC9F_U7Y571F9CD3xoY9uMpn-ryw9rR46wZ4Kg-mK4VcdUwXg3Kx7vvXqKQMooi-0nQGdftk1cBPvhbL2FlyyTmPZqKxkfE0G4MHsSlkVEPUoT0r9auNkJ6Pdq4pIXV30c9UuaNTjPbdQdC988hpiKZk3WojKBBWReww2DceZ4MnTEGRZsyiwP370HJJE"/>
+<div class="absolute top-3 left-3 bg-tertiary-container/80 backdrop-blur px-2 py-1 rounded-lg text-[10px] font-bold text-on-tertiary-container uppercase">Low Stock</div>
+<button class="absolute bottom-3 right-3 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shadow-lg transition-all active:scale-90 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="px-2">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline-md text-body-lg text-on-surface">Wild Blueberries</h4>
+<span class="text-primary font-bold">$6.50/pt</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[12px] font-semibold">4.9</span>
+<span class="text-[12px] text-on-surface-variant ml-1">(340 reviews)</span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-lowest rounded-3xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Multiple whole and sliced blood oranges showing their deep ruby-red interior flesh. The citrus is vibrant and juicy, presented on a light gray background with a high-end editorial feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1AvjMpajAFYbZ_N8Sr7735SXK5iUQFE39c-A4yzRNnEQpJiu6vmFrLT5Rmb0mulOU_EAWa8TFytuSF6tFp6-zUFhY_EX6AZvjx04HQVe2iWmzKzG3kBdL9GvAtE95IQMmJ3zYRMuh5SpJLs2S1y-QX3t_GPzkjhPe3wyWMzB9Gc302JY8Yib0OOxpEDvw9e2igWLp4mXn3AS_EBOyXhR_u3MQ_7kWMWzUcH9vtbcdNX6SMSt0xFEKSZ-S0tHZjlTSNbZVaAsHAsI"/>
+<div class="absolute top-3 left-3 bg-primary-fixed/80 backdrop-blur px-2 py-1 rounded-lg text-[10px] font-bold text-on-primary-fixed uppercase">Organic</div>
+<button class="absolute bottom-3 right-3 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shadow-lg transition-all active:scale-90 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="px-2">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline-md text-body-lg text-on-surface">Blood Oranges</h4>
+<span class="text-primary font-bold">$5.25/lb</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[12px] font-semibold">4.7</span>
+<span class="text-[12px] text-on-surface-variant ml-1">(88 reviews)</span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface-container-lowest rounded-3xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Two perfectly ripe Fuji apples with a speckled red and yellow skin. The apples are sitting on a wooden surface with a soft, warm orchard background. The lighting is natural and bright." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkMVq9iQBytrlrB-W4De-Xq41bE8mdMuCxjYpMJ--Nz9uKXWVQpX0OYOebkhhTNfe8ofsMWO1_ZL-t9bmvYgSBmwbaK2lbVUBy-UiqtX77jBlUpptUNDpWTu3tphLEr9gyTbjKZxOEl6m6IemiVNaXDHpxSdzC59lrsdzC6vD8dfOb_dOE-ZFkgxej0SolZQSbThv02tBcDXhixccBGhVCpktWIeHfJ0xirCDaIRUjh9TGxh-EmwRXw6pa5vEKE4aX9chc4IQwpWA"/>
+<div class="absolute top-3 left-3 bg-secondary-container/80 backdrop-blur px-2 py-1 rounded-lg text-[10px] font-bold text-on-secondary-container uppercase">Local</div>
+<button class="absolute bottom-3 right-3 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shadow-lg transition-all active:scale-90 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="px-2">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline-md text-body-lg text-on-surface">Fuji Apples</h4>
+<span class="text-primary font-bold">$3.99/lb</span>
+</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[12px] font-semibold">4.6</span>
+<span class="text-[12px] text-on-surface-variant ml-1">(215 reviews)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshness Progress Section -->
+<section class="py-24 max-w-container-max mx-auto px-margin-desktop">
+<div class="bg-primary text-on-primary rounded-[48px] p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/2 relative z-10">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">Harvested with precision, delivered with care.</h2>
+<p class="font-body-lg text-body-lg opacity-80 mb-10">Our digital tracking ensures you know exactly when your fruit left the tree and arrived at your door. We guarantee a 48-hour peak-freshness window.</p>
+<!-- Freshness Indicator Component -->
+<div class="flex flex-wrap gap-12">
+<div class="flex flex-col items-center gap-4">
+<div class="w-24 h-24 rounded-full border-4 border-primary-fixed-dim/30 flex items-center justify-center relative">
+<svg class="absolute inset-0 w-full h-full -rotate-90">
+<circle class="text-secondary-fixed" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-dasharray="276" stroke-dashoffset="40" stroke-width="4"></circle>
+</svg>
+<span class="font-bold text-headline-md">92%</span>
+</div>
+<span class="font-label-sm text-label-sm">Nutrient Retention</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="w-24 h-24 rounded-full border-4 border-primary-fixed-dim/30 flex items-center justify-center relative">
+<svg class="absolute inset-0 w-full h-full -rotate-90">
+<circle class="text-secondary-fixed" cx="48" cy="48" fill="transparent" r="44" stroke="currentColor" stroke-dasharray="276" stroke-dashoffset="10" stroke-width="4"></circle>
+</svg>
+<span class="font-bold text-headline-md">24h</span>
+</div>
+<span class="font-label-sm text-label-sm">Avg. Harvest Time</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 relative">
+<div class="aspect-video bg-surface-container rounded-3xl overflow-hidden shadow-2xl relative">
+<img class="w-full h-full object-cover" data-alt="Close-up artistic shot of a farmer's hands gently picking a perfectly ripe peach from a leafy green tree. Sunlight filters through the leaves, creating beautiful bokeh and a warm, atmospheric mood. The shot is high-detail, showing the fine fuzz on the peach skin." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyD542-eqno_rSujsxrqVqElG4fTD6q52d5DxsOP9-53qw9ksqsE_ptfDLs-ml8brMJ8CyTi4eLUCWWoNEgZ3TTjbF9kHW4cGNHIBStrchSf7K5alkgjH4q9JS1NTeatg4_bjRgV6j0vRes-osDjip4DkydCItG55nKMTSUA4wL0hEQ6tK01GHw7R1FdRiN-eehkelmltCZj5_Vcyr42Yr5-YxaHnqrH_k5WtuFYv-u6df_IgcdD7l3xu6CIMu20-G4ncDEk0x2RE"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+<div class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center cursor-pointer hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-[40px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+<!-- Decorative floating element -->
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-secondary-fixed/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-highest dark:bg-inverse-surface">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim block mb-2">Organic Orchard</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant max-w-xs">Cultivating the finest organic produce and delivering it with transparency and heart.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-6 font-label-sm text-label-sm">
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity hover:opacity-80" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity hover:opacity-80" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity hover:opacity-80" href="#">Shipping Info</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline hover:text-primary dark:hover:text-primary-fixed-dim transition-opacity hover:opacity-80" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-6 text-center px-margin-desktop max-w-container-max mx-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Organic Orchard. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for scroll reveals
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.bento-grid > div, .grid > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

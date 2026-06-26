@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Organic Orchard | Crisp Red Apple</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f0f1f0",
+                    "surface-bright": "#f9f9f8",
+                    "surface-container-high": "#e7e8e7",
+                    "outline-variant": "#bfc9c1",
+                    "primary-fixed-dim": "#95d4b3",
+                    "surface-dim": "#d9dad9",
+                    "surface-tint": "#2c694e",
+                    "error": "#ba1a1a",
+                    "on-secondary-container": "#6b4b00",
+                    "surface": "#f9f9f8",
+                    "secondary-fixed": "#ffdea9",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdad6",
+                    "tertiary-container": "#be121a",
+                    "primary-fixed": "#b1f0ce",
+                    "tertiary-fixed-dim": "#ffb4ab",
+                    "on-tertiary-container": "#ffcec9",
+                    "inverse-surface": "#2e3131",
+                    "background": "#f9f9f8",
+                    "surface-container": "#edeeed",
+                    "outline": "#707973",
+                    "on-secondary-fixed-variant": "#5e4100",
+                    "on-background": "#191c1c",
+                    "on-error-container": "#93000a",
+                    "secondary": "#7d5800",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary": "#0f5238",
+                    "on-primary-fixed": "#002114",
+                    "surface-container-low": "#f3f4f3",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#271900",
+                    "surface-container-highest": "#e1e3e2",
+                    "secondary-container": "#ffb702",
+                    "tertiary": "#95000d",
+                    "inverse-primary": "#95d4b3",
+                    "primary-container": "#2d6a4f",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed-dim": "#ffba27",
+                    "on-tertiary-fixed": "#410002",
+                    "on-primary-container": "#a8e7c5",
+                    "on-primary-fixed-variant": "#0e5138",
+                    "surface-variant": "#e1e3e2",
+                    "on-surface-variant": "#404943",
+                    "on-tertiary-fixed-variant": "#93000d",
+                    "on-surface": "#191c1c",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Be Vietnam Pro"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-sm": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .shadow-soft {
+            box-shadow: 0px 4px 20px rgba(15, 82, 56, 0.05);
+        }
+        .hover-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 12px 30px rgba(15, 82, 56, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface dark:bg-surface-dim shadow-sm">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim font-bold cursor-pointer transition-all active:scale-95">Organic Orchard</span>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-6">
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Shop</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Categories</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Local</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Harvest</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">About</a>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-on-surface-variant cursor-pointer p-2 hover:bg-surface-container rounded-full transition-all active:scale-95">shopping_cart</button>
+<button class="material-symbols-outlined text-on-surface-variant cursor-pointer p-2 hover:bg-surface-container rounded-full transition-all active:scale-95">account_circle</button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Breadcrumbs -->
+<nav class="flex items-center gap-2 mb-8 text-on-surface-variant font-label-sm text-label-sm">
+<span class="hover:text-primary cursor-pointer transition-colors">Shop</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Fruits</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary font-bold">Organic Crisp Red Apple</span>
+</nav>
+<!-- Product Bento Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left: High-Res Image Gallery -->
+<div class="lg:col-span-7 space-y-6">
+<div class="relative bg-surface-container-lowest rounded-xl overflow-hidden aspect-square shadow-soft group">
+<div class="absolute top-4 left-4 z-10 flex flex-col gap-2">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">eco</span>
+                            Organic
+                        </span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+                            Local
+                        </span>
+</div>
+<img alt="Crisp Red Apple" class="w-full h-full object-contain p-12 transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9iO8EPa-kN6IMkcpuNE5PdrmBkE6M2kLGuf7qrhkhvms2LVQviU3ZYCd0_fdAUvPiMvcaIRz5ioGbzDPiTObqw1uix11B-7vcbOZDWzAtuHqMIiJG9jYxSTNouHGIaFhS6gGmm4snHy4cRV9sAgFebsXe4v-Zf0S3KfaF2bI3SPygfMe0A8BXP3OKIzYRcxQqFF3_ai3opT1Tg9M5HN0fKhEBmSqUH_BAsFFrgKulNjUB9l3-YgNypqAtZGLj00_P612CddI3HCc"/>
+<!-- Zoom Action -->
+<button class="absolute bottom-4 right-4 bg-white/80 backdrop-blur-md p-3 rounded-full shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-on-surface">zoom_in</span>
+</button>
+</div>
+<!-- Thumbnails -->
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="w-24 h-24 rounded-lg bg-surface-container-lowest border-2 border-primary p-2 flex-shrink-0 cursor-pointer">
+<img class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9iO8EPa-kN6IMkcpuNE5PdrmBkE6M2kLGuf7qrhkhvms2LVQviU3ZYCd0_fdAUvPiMvcaIRz5ioGbzDPiTObqw1uix11B-7vcbOZDWzAtuHqMIiJG9jYxSTNouHGIaFhS6gGmm4snHy4cRV9sAgFebsXe4v-Zf0S3KfaF2bI3SPygfMe0A8BXP3OKIzYRcxQqFF3_ai3opT1Tg9M5HN0fKhEBmSqUH_BAsFFrgKulNjUB9l3-YgNypqAtZGLj00_P612CddI3HCc"/>
+</div>
+<!-- Mock thumbnails with generic visual representations -->
+<div class="w-24 h-24 rounded-lg bg-surface-container-lowest border border-outline-variant p-2 flex-shrink-0 cursor-pointer hover:border-primary transition-colors">
+<div class="w-full h-full bg-surface-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-outline">image</span>
+</div>
+</div>
+<div class="w-24 h-24 rounded-lg bg-surface-container-lowest border border-outline-variant p-2 flex-shrink-0 cursor-pointer hover:border-primary transition-colors">
+<div class="w-full h-full bg-surface-container flex items-center justify-center rounded">
+<span class="material-symbols-outlined text-outline">image</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Product Info & Actions -->
+<div class="lg:col-span-5 sticky top-24">
+<div class="glass-card rounded-xl p-8 shadow-soft border border-surface-container-high">
+<div class="mb-2 flex items-center gap-2">
+<div class="flex">
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary-container text-[20px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(4.9 • 128 Reviews)</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-4">Crisp Red Apple</h1>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-bold text-primary">$2.49</span>
+<span class="font-body-md text-on-surface-variant">/ lb</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Hand-picked from our sun-drenched Washington orchards, these organic Red Delicious apples offer a signature snap and a burst of natural honey-sweet juice in every bite. Grown without synthetic pesticides, they are the pinnacle of orchard-fresh quality.
+                    </p>
+<!-- Custom Component: Freshness Indicator -->
+<div class="bg-surface-container-low rounded-lg p-4 mb-8 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative w-12 h-12 flex items-center justify-center">
+<svg class="absolute inset-0 w-full h-full -rotate-90">
+<circle cx="24" cy="24" fill="transparent" r="20" stroke="#E1E3E2" stroke-width="4"></circle>
+<circle cx="24" cy="24" fill="transparent" r="20" stroke="#0F5238" stroke-dasharray="125" stroke-dashoffset="12" stroke-width="4"></circle>
+</svg>
+<span class="material-symbols-outlined text-primary text-[24px]">leaf_spark</span>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-primary uppercase">Harvest Freshness</h4>
+<p class="font-body-md text-on-surface text-[14px]">Picked 48 hours ago</p>
+</div>
+</div>
+<span class="bg-primary-container/20 text-primary px-3 py-1 rounded-full text-[12px] font-bold">OPTIMAL</span>
+</div>
+<div class="space-y-6">
+<!-- Quantity Picker -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-3 uppercase">Select Quantity (lbs)</label>
+<div class="flex items-center bg-surface-container-high rounded-full w-fit p-1">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90" onclick="decrement()">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<input class="w-12 bg-transparent text-center font-bold text-on-surface border-none focus:ring-0" id="qty" min="1" type="number" value="1"/>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90" onclick="increment()">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Add to Cart -->
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-[0.98] shadow-lg">
+<span class="material-symbols-outlined">shopping_basket</span>
+                                Add to Cart
+                            </button>
+<button class="w-14 h-14 border-2 border-primary-container rounded-xl flex items-center justify-center text-primary hover:bg-primary-container/10 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="mt-8 pt-8 border-t border-outline-variant grid grid-cols-2 gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<span class="font-label-sm text-[12px] text-on-surface-variant">Non-GMO Project Verified</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+<span class="font-label-sm text-[12px] text-on-surface-variant">Next-Day Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Products Section -->
+<section class="mt-24">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="font-display-lg-mobile md:font-headline-md text-display-lg-mobile md:text-headline-md text-on-background mb-2">Pairs Well With</h2>
+<p class="font-body-md text-on-surface-variant">Complete your fruit bowl with these fresh favorites.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:underline transition-all" href="#">
+                    View All Fruits
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Related 1: Orange -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest rounded-xl aspect-square mb-4 p-8 relative overflow-hidden shadow-soft hover-lift">
+<span class="absolute top-3 left-3 bg-primary-container/20 text-primary px-2 py-0.5 rounded text-[10px] font-bold">ORGANIC</span>
+<img alt="Fresh Orange" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKFEdko4glKUTh9k8X7oHfSRytP4kSIwIRSA-UvEaBjs5P3_yhDUA_s_UoUV_VIafoy7Tp0CPJUVee3pNRh1b7HXo7e9RXB81BuIWQqeIby7Feb4YFm6-RCwdplzfGTUzocemVD13IuSVtUsTO6OgMdrC_6pZtRzvK7xpPwuBJ7q6Ij9wfmwCYkSqYbAvXHCAI8VTdbfoTyBsN80JW-v7k8HdcDizTkuaQJ9xrUnnWeVpJSaA58BQjgGh-T5IHo9fznWc9RmGaejA"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center transition-all translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<h3 class="font-headline-md text-[18px] text-on-surface group-hover:text-primary transition-colors">Juicy Valencia Orange</h3>
+<p class="text-primary font-bold mt-1">$1.99 / lb</p>
+</div>
+<!-- Related 2: Banana -->
+<div class="group cursor-pointer">
+<div class="bg-surface-container-lowest rounded-xl aspect-square mb-4 p-8 relative overflow-hidden shadow-soft hover-lift">
+<span class="absolute top-3 left-3 bg-secondary-container/20 text-on-secondary-container px-2 py-0.5 rounded text-[10px] font-bold">BEST SELLER</span>
+<img alt="Ripe Banana" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADt_TZkaa1eUaCYUfSKkJZ-PpYLnYt1k6gy6aJCdoe_iICuLIXIRdU-7VF7SP6RwmpJgeoqHPlfLxK5tPmsOtk0NTZWm22cecNRuGfG4M3r-Di0WVI7rNNQWXWiJQ46nOVcXEb5tjm1W-hG_mDYDUiN4yosaodDFvcXwk2jafAZkK3msJszHZ_dMtIqPl7QDZlTQmCvTfk-DOQylGkWh4uJVNvNWcntit3lVi_LQZRcPsOiI5S4BeyeYqVm3vM0MfaMUsvm-Sm8C4"/>
+<button class="absolute bottom-4 right-4 w-10 h-10 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center transition-all translate-y-12 opacity-0 group-hover:translate-y-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<h3 class="font-headline-md text-[18px] text-on-surface group-hover:text-primary transition-colors">Fair Trade Bananas</h3>
+<p class="text-primary font-bold mt-1">$0.89 / lb</p>
+</div>
+<!-- Spacer cards to maintain grid aesthetic -->
+<div class="hidden lg:block bg-surface-container-low/30 rounded-xl aspect-square border-2 border-dashed border-outline-variant flex flex-col items-center justify-center text-center p-6">
+<span class="material-symbols-outlined text-outline-variant text-[48px] mb-4">add_shopping_cart</span>
+<p class="font-label-sm text-on-surface-variant">Discover more seasonal arrivals</p>
+</div>
+<div class="hidden lg:block bg-surface-container-low/30 rounded-xl aspect-square border-2 border-dashed border-outline-variant flex flex-col items-center justify-center text-center p-6">
+<span class="material-symbols-outlined text-outline-variant text-[48px] mb-4">redeem</span>
+<p class="font-label-sm text-on-surface-variant">Build your custom fruit bundle</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-highest dark:bg-inverse-surface">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-12 max-w-container-max mx-auto gap-8">
+<div class="flex flex-col gap-4">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim font-bold">Organic Orchard</span>
+<p class="max-w-xs text-on-surface-variant font-body-md text-sm">Dedicated to bringing the finest organic produce directly from small-scale farms to your family's table.</p>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">public</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">eco</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">psychiatry</span>
+</div>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-8 md:gap-12">
+<div class="flex flex-col gap-3">
+<span class="font-bold text-on-surface text-label-sm">Links</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-all" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-bold text-on-surface text-label-sm">Support</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-all" href="#">Shipping Info</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:underline hover:text-primary transition-all" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-6 border-t border-outline-variant max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Organic Orchard. All Rights Reserved.</span>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+<span class="material-symbols-outlined text-on-surface-variant">nest_eco_leaf</span>
+<span class="material-symbols-outlined text-on-surface-variant">package_2</span>
+</div>
+</div>
+</footer>
+<script>
+        function increment() {
+            const input = document.getElementById('qty');
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function decrement() {
+            const input = document.getElementById('qty</script></body></html>
